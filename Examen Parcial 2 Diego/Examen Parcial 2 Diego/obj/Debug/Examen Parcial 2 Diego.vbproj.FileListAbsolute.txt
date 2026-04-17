@@ -1,0 +1,12 @@
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\bin\Debug\Examen Parcial 2 Diego.exe.config
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\bin\Debug\Examen Parcial 2 Diego.exe
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\bin\Debug\Examen Parcial 2 Diego.pdb
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\bin\Debug\Examen Parcial 2 Diego.xml
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen Parcial 2 Diego.vbprojAssemblyReference.cache
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen_Parcial_2_Diego.Form1.resources
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen_Parcial_2_Diego.Resources.resources
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen Parcial 2 Diego.vbproj.GenerateResource.cache
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen Parcial 2 Diego.vbproj.CoreCompileInputs.cache
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen Parcial 2 Diego.exe
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen Parcial 2 Diego.xml
+C:\DIEGO 24612\Examen Parcial 2 Diego\Examen Parcial 2 Diego\obj\Debug\Examen Parcial 2 Diego.pdb
